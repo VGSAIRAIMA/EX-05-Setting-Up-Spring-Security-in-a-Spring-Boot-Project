@@ -1,4 +1,7 @@
 # EXP05-Setting-Up-Spring-Security-in-a-Spring-Boot-Project
+
+## NAME: V G SAIRAIMA
+## REG NO : 212225040359
 ## AIM:
 To write a program for setting up Spring Security in a Spring Boot project to secure endpoints with basic authentication and role-based access control.
 
@@ -74,3 +77,17 @@ public class HelloController {
         return "This is a secured endpoint. You are authenticated!";
     }
 }
+
+## OUTPUT
+
+<img width="1913" height="962" alt="Screenshot 2026-12-02 203139" src="https://github.com/user-
+attachments/assets/22bf1ffa-f1f9-44d6-b800-ecf39ae6af21" />
+
+<img width="1917" height="953" alt="Screenshot 2026-12-02 203216" src="https://github.com/user-attachments/assets/5f9670b2-e217-45d1-ae0c-ccfa55979b2c" />
+
+<img width="1912" height="957" alt="Screenshot 2026-12-02 203228" src="https://github.com/user-attachments/assets/45a16714-fef2-44cc-a470-63a26e629519" />
+
+## RESULT:
+Hence, to write a program for setting up Spring Security in a Spring Boot project to secure endpoints with basic authentication and role-based access control is successfully completed.
+
+
