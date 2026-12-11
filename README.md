@@ -39,6 +39,7 @@ Secure endpoints will prompt for username and password.
     </dependency>
 </dependencies>
 ### SecurityConfig.java (Spring Boot 3.x / Spring Security 6+)
+```
 @Configuration
 @EnableWebSecurity
 public class SecurityConfig {
@@ -63,6 +64,7 @@ public class SecurityConfig {
         return new InMemoryUserDetailsManager(user);
     }
 }
+```
 ###HelloController.java
 @RestController
 public class HelloController {
@@ -77,7 +79,6 @@ public class HelloController {
         return "This is a secured endpoint. You are authenticated!";
     }
 }
-
 ## OUTPUT
 
 <img width="1913" height="962" alt="Screenshot 2026-12-02 203139" src="https://github.com/user-
